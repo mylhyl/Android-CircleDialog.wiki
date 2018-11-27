@@ -1,6 +1,7 @@
 ```java
     new CircleDialog.Builder(this)
-            .setPopup(anchorView, triangleGravity)//anchorView参照view，triangleGravity三角的位置
+             //anchorView参照view，triangleGravity三角的位置
+            .setPopup(anchorView, triangleGravity)
             .setPopupItems(items, OnRvItemClickListener)//Arrays或List
             .setPopupItems(items, layoutManager, OnRvItemClickListener)
             .setPopupItems(Adapter, layoutManager)
