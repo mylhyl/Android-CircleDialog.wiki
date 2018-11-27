@@ -1,3 +1,4 @@
+v3版本独享
 ```java
     new CircleDialog.Builder(this)
              //anchorView参照view，triangleGravity三角的位置
