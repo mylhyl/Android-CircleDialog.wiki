@@ -4,3 +4,5 @@
 4. [输入对话框](https://github.com/mylhyl/Android-CircleDialog/wiki/%E8%BE%93%E5%85%A5%E5%AF%B9%E8%AF%9D%E6%A1%86)
 5. [进度对话框](https://github.com/mylhyl/Android-CircleDialog/wiki/%E8%BF%9B%E5%BA%A6%E5%AF%B9%E8%AF%9D%E6%A1%86)
 6. [lottie动画框](https://github.com/mylhyl/Android-CircleDialog/wiki/lottie%E5%8A%A8%E7%94%BB%E6%A1%86)
+7.
+8. [v2与v3区别](https://github.com/mylhyl/Android-CircleDialog/wiki/v2%E4%B8%8Ev3%E5%8C%BA%E5%88%AB)
