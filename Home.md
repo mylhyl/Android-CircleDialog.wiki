@@ -1,4 +1,4 @@
-1. [对话框通用属性](https://github.com/mylhyl/Android-CircleDialog/wiki/%E5%AF%B9%E8%AF%9D%E6%A1%86%E5%B1%9E%E6%80%A7)
+1. [对话框属性](https://github.com/mylhyl/Android-CircleDialog/wiki/%E5%AF%B9%E8%AF%9D%E6%A1%86%E5%B1%9E%E6%80%A7)
 2. [普通对话框](https://github.com/mylhyl/Android-CircleDialog/wiki/%E6%99%AE%E9%80%9A%E5%AF%B9%E8%AF%9D%E6%A1%86)
 3. [列表对话框](https://github.com/mylhyl/Android-CircleDialog/wiki/%E5%88%97%E8%A1%A8%E5%AF%B9%E8%AF%9D%E6%A1%86)
 4. [输入对话框](https://github.com/mylhyl/Android-CircleDialog/wiki/%E8%BE%93%E5%85%A5%E5%AF%B9%E8%AF%9D%E6%A1%86)
