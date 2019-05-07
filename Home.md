@@ -6,3 +6,4 @@
 6. [lottie动画框](https://github.com/mylhyl/Android-CircleDialog/wiki/lottie%E5%8A%A8%E7%94%BB%E6%A1%86)
 7. [popup](https://github.com/mylhyl/Android-CircleDialog/wiki/popup)
 8. [v2与v3区别](https://github.com/mylhyl/Android-CircleDialog/wiki/v2%E4%B8%8Ev3%E5%8C%BA%E5%88%AB)
+9. [v3与v4区别](https://github.com/mylhyl/Android-CircleDialog/wiki/v3%E4%B8%8Ev4%E5%8C%BA%E5%88%AB)
