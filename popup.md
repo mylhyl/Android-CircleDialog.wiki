@@ -1,4 +1,4 @@
-v3版本独享
+v3版本独享，popup兼容性不是很好，建议换成其它成熟的第三方popup库，感谢支持！v3以上版本将去掉此popup功能
 ```java
     new CircleDialog.Builder()
              //anchorView参照view，triangleGravity三角的位置
