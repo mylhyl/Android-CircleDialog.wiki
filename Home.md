@@ -8,5 +8,5 @@
 8. [popup v3版本独享](https://github.com/mylhyl/Android-CircleDialog/wiki/popup)
 9. [v2与v3区别](https://github.com/mylhyl/Android-CircleDialog/wiki/v2%E4%B8%8Ev3%E5%8C%BA%E5%88%AB)
 10. [v3与v4区别](https://github.com/mylhyl/Android-CircleDialog/wiki/v3%E4%B8%8Ev4%E5%8C%BA%E5%88%AB)
-11. 注意事项
+11. [注意事项](https://github.com/mylhyl/Android-CircleDialog/wiki/%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9)
 * body必须要有，否则NullPointerException
